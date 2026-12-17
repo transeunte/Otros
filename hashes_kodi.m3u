@@ -14,165 +14,107 @@
 #EXTGRP: group-title="RFEF TV" group-logo="https://rfef.es/themes/custom/rfef/img/rfef-share.png"
 #EXTGRP: group-title="TDT" group-logo="https://i.ibb.co/j9xn42jB/logo-tdt.png"
 
-#EXTINF:-1 tvg-id="DAZN Baloncesto" tvg-logo="https://www.adslzone.net/app/uploads-adslzone.net/2025/12/dazn-baloncesto-movistar-plus.png" group-title="BALONCESTO",DAZN Baloncesto 720p *
-plugin://script.module.horus?action=play&id=184baa1b17d648f72af397ac9752b26aa9f7d378
-#EXTINF:-1 tvg-id="DAZN Baloncesto" tvg-logo="https://www.adslzone.net/app/uploads-adslzone.net/2025/12/dazn-baloncesto-movistar-plus.png" group-title="BALONCESTO",DAZN Baloncesto 720p **
-plugin://script.module.horus?action=play&id=7c999fd33e827ed6fae156a732f7ab632c9eee21
-#EXTINF:-1 tvg-id="DAZN Baloncesto" tvg-logo="https://www.adslzone.net/app/uploads-adslzone.net/2025/12/dazn-baloncesto-movistar-plus.png" group-title="BALONCESTO",DAZN Baloncesto 1080p *
-plugin://script.module.horus?action=play&id=83dde4c7d29af84142dcd0ab99d8b64d6712bfd4
-#EXTINF:-1 tvg-id="DAZN Baloncesto" tvg-logo="https://www.adslzone.net/app/uploads-adslzone.net/2025/12/dazn-baloncesto-movistar-plus.png" group-title="BALONCESTO",DAZN Baloncesto 1080p **
-plugin://script.module.horus?action=play&id=9c20fb0be1246be3fc9db8d76a7b5b150737454e
-#EXTINF:-1 tvg-id="DAZN Baloncesto" tvg-logo="https://www.adslzone.net/app/uploads-adslzone.net/2025/12/dazn-baloncesto-movistar-plus.png" group-title="BALONCESTO",DAZN Baloncesto 1080p **
-plugin://script.module.horus?action=play&id=9c081f3fa177232d4eb6e53ed3b5b41c58146549
-#EXTINF:-1 tvg-id="DAZN Baloncesto 2" tvg-logo="https://www.adslzone.net/app/uploads-adslzone.net/2025/12/dazn-baloncesto-movistar-plus.png" group-title="BALONCESTO",DAZN Baloncesto 2 1080p **
-plugin://script.module.horus?action=play&id=8706a7531516285f1379173ba9eb8776712d9e19
-#EXTINF:-1 tvg-id="DAZN Baloncesto 3" tvg-logo="https://www.adslzone.net/app/uploads-adslzone.net/2025/12/dazn-baloncesto-movistar-plus.png" group-title="BALONCESTO",DAZN Baloncesto 3 1080p **
-plugin://script.module.horus?action=play&id=4cbd47856dd905cd4bfeba7b860f88a01296672b
+#EXTINF:-1 tvg-id="M+ Baloncesto" tvg-logo="https://www.adslzone.net/app/uploads-adslzone.net/2026/04/baloncesto-movistar-plus-canales.jpg" group-title="BALONCESTO",M+ Baloncesto 1080p *
+plugin://script.module.horus?action=play&id=f14ceba5ddbdd5bef7413e3879ec4f319d05858c
 #EXTINF:-1 tvg-id="M+ Baloncesto" tvg-logo="https://www.adslzone.net/app/uploads-adslzone.net/2026/04/baloncesto-movistar-plus-canales.jpg" group-title="BALONCESTO",M+ Baloncesto 1080p **
-plugin://script.module.horus?action=play&id=97c78b66136c3db93d9e7f330f4aeba0134015b1
+plugin://script.module.horus?action=play&id=a2f781603271943096f36e8b9d9916931ccad6f9
 #EXTINF:-1 tvg-id="M+ Baloncesto 2" tvg-logo="https://www.adslzone.net/app/uploads-adslzone.net/2026/04/baloncesto-movistar-plus-canales.jpg" group-title="BALONCESTO",M+ Baloncesto 2 1080p *
-plugin://script.module.horus?action=play&id=1703783cabf9deb881d770f480bd401c8364afe9
+plugin://script.module.horus?action=play&id=b7e45416a5ce54e166b872254c03c7c1d135db6e
 #EXTINF:-1 tvg-id="M+ Baloncesto 2" tvg-logo="https://www.adslzone.net/app/uploads-adslzone.net/2026/04/baloncesto-movistar-plus-canales.jpg" group-title="BALONCESTO",M+ Baloncesto 2 1080p **
-plugin://script.module.horus?action=play&id=e40a80f41edfa17a6861d162c282025a8809c85c
+plugin://script.module.horus?action=play&id=3b26e6c207d6eb36f26028c2ffb9468b796be7fa
 #EXTINF:-1 tvg-logo="https://www.adslzone.net/app/uploads-adslzone.net/2026/04/baloncesto-movistar-plus-canales.jpg" group-title="BALONCESTO",M+ Baloncesto 3 1080p **
-plugin://script.module.horus?action=play&id=0814944e3d708706c6cdbfd7419432f5939d406f
-#EXTINF:-1 tvg-logo="https://www.adslzone.net/app/uploads-adslzone.net/2026/04/baloncesto-movistar-plus-canales.jpg" group-title="BALONCESTO",M+ Baloncesto 5 1080p *
-plugin://script.module.horus?action=play&id=63a8d6886b60a6e0861f83ffb2337e42962ce14e
-#EXTINF:-1 tvg-id="DAZN 1 HD" tvg-logo="https://i.ibb.co/FVzKq1y/dazn1.png" group-title="DAZN",DAZN 1 720p *
-plugin://script.module.horus?action=play&id=8c237ce3b2aa70bbb5edfc81dfe75dead7428dc7
-#EXTINF:-1 tvg-id="DAZN 1 HD" tvg-logo="https://i.ibb.co/FVzKq1y/dazn1.png" group-title="DAZN",DAZN 1 1080p *
-plugin://script.module.horus?action=play&id=08a599ef7a03d88708a7e9f4d7b2d2136b29ebf8
-#EXTINF:-1 tvg-id="DAZN 3 HD" tvg-logo="https://i.ibb.co/FVzKq1y/dazn1.png" group-title="DAZN",DAZN 3 1080p **
-plugin://script.module.horus?action=play&id=63633adafa955d7d720e0f2753b4b59185056dcb
-#EXTINF:-1 tvg-id="DAZN 4 HD" tvg-logo="https://i.ibb.co/FVzKq1y/dazn1.png" group-title="DAZN",DAZN 4 **
-plugin://script.module.horus?action=play&id=9022eea722d1bf29b225702013c60ab0528eee6b
-#EXTINF:-1 tvg-id="Eurosport 1 HD" tvg-logo="https://i.ibb.co/r2Yd7xD/euro1.png" group-title="EUROSPORT",Eurosport 1 720p **
-plugin://script.module.horus?action=play&id=81fdcf0191fac6115e282720e9961bb15972a870
-#EXTINF:-1 tvg-id="Eurosport 1 HD" tvg-logo="https://i.ibb.co/r2Yd7xD/euro1.png" group-title="EUROSPORT",Eurosport 1 1080p *
-plugin://script.module.horus?action=play&id=e33f30c8bd21ea5f8231566efa3eb95f4dcaa301
-#EXTINF:-1 tvg-id="Eurosport 1 HD" tvg-logo="https://i.ibb.co/r2Yd7xD/euro1.png" group-title="EUROSPORT",Eurosport 1 1080p **
-plugin://script.module.horus?action=play&id=107b58bfae0482f1cccbcf8813e437b523785951
-#EXTINF:-1 tvg-id="Eurosport 2" tvg-logo="https://i.ibb.co/M6h4Qyd/euro2.png" group-title="EUROSPORT",Eurosport 2 720p **
-plugin://script.module.horus?action=play&id=cdae3a42e94cd5d5fa8696e4d1949ed5f0ee9a09
-#EXTINF:-1 tvg-id="Eurosport 2" tvg-logo="https://i.ibb.co/M6h4Qyd/euro2.png" group-title="EUROSPORT",Eurosport 2 1080p *
-plugin://script.module.horus?action=play&id=8d20c81769b0892115495f456111ffdf2a2eb9e0
-#EXTINF:-1 tvg-id="Eurosport 2" tvg-logo="https://i.ibb.co/M6h4Qyd/euro2.png" group-title="EUROSPORT",Eurosport 2 1080p **
-plugin://script.module.horus?action=play&id=456ec9a0fa96937b0e29feb502ef5a4f86ed2f19
-#EXTINF:-1 tvg-id="LaLiga TV Hypermotion HD" tvg-logo="https://i.ibb.co/CBdGc9f/hypermotion1.png" group-title="HYPERMOTION",LaLiga TV Hypermotion 720p **
-plugin://script.module.horus?action=play&id=8ebf5d187b10a544348297207b84fba823281f84
-#EXTINF:-1 tvg-id="LaLiga TV Hypermotion HD" tvg-logo="https://i.ibb.co/CBdGc9f/hypermotion1.png" group-title="HYPERMOTION",LaLiga TV Hypermotion 1080p **
-plugin://script.module.horus?action=play&id=05927d2aac2575e5cc831aca6cbc6c9470336989
-#EXTINF:-1 tvg-id="LaLiga TV Hypermotion 2" tvg-logo="https://i.ibb.co/8K0VrQV/hypermotion2.png" group-title="HYPERMOTION",LaLiga TV Hypermotion 2 720p *
-plugin://script.module.horus?action=play&id=beea96fc5734b68347c4f1f52866f9be60a44a33
-#EXTINF:-1 tvg-id="LaLiga TV Hypermotion 2" tvg-logo="https://i.ibb.co/8K0VrQV/hypermotion2.png" group-title="HYPERMOTION",LaLiga TV Hypermotion 2 1080p **
-plugin://script.module.horus?action=play&id=286bb372922a5a62858014b5d639dd77575f75d0
-#EXTINF:-1 tvg-id="DAZN LaLiga HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/spain/dazn-laliga-es.png" group-title="LA LIGA",DAZN LaLiga 720p **
-plugin://script.module.horus?action=play&id=5fc8ed2e8055f14f5f8d80eaf970f8018d8c2fac
-#EXTINF:-1 tvg-id="DAZN LaLiga HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/spain/dazn-laliga-es.png" group-title="LA LIGA",DAZN LaLiga 1080p **
-plugin://script.module.horus?action=play&id=6164f5fed6b14e5a6509f259d72dee7570090021
-#EXTINF:-1 tvg-id="DAZN LaLiga 2 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/spain/dazn-laliga-2-es.png" group-title="LA LIGA",DAZN LaLiga 2 1080p *
-plugin://script.module.horus?action=play&id=173578a13c94732e3ab2860cb1d4d31fef357882
+plugin://script.module.horus?action=play&id=dbebe7284da3c2aece3b7a86139852b43f536d82
+#EXTINF:-1 tvg-logo="https://www.adslzone.net/app/uploads-adslzone.net/2026/04/baloncesto-movistar-plus-canales.jpg" group-title="BALONCESTO",M+ Baloncesto 5 1080p **
+plugin://script.module.horus?action=play&id=eb3218d4d5edac7c9b415f9c389a541766e8c1a6
+#EXTINF:-1 group-title="LA LIGA",Disney + LaLiga 1 *
+plugin://script.module.horus?action=play&id=5ab8387dc1bf3038748cf2344a96ee2c8ee2ecfb
+#EXTINF:-1 tvg-id="M+ LaLiga HD" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="LA LIGA",M+ LaLiga 720p *
+plugin://script.module.horus?action=play&id=2fa11516a9bc385069a1ba4fe508ef5968ad4c0c
+#EXTINF:-1 tvg-id="M+ LaLiga HD" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="LA LIGA",M+ LaLiga 720p *
+plugin://script.module.horus?action=play&id=8022aea582b70f26965f9f4f1dc362d97e7abe53
 #EXTINF:-1 tvg-id="M+ LaLiga HD" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="LA LIGA",M+ LaLiga 720p **
-plugin://script.module.horus?action=play&id=534ee35c8ffe884019803794315312bc6dbb6984
+plugin://script.module.horus?action=play&id=8f92dfb2ad3623a1da2a15a8ce52358d60fa7a43
 #EXTINF:-1 tvg-id="M+ LaLiga HD" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="LA LIGA",M+ LaLiga 1080p **
-plugin://script.module.horus?action=play&id=a9c1c281f7968ad258de289ab2e26ef76f16991a
+plugin://script.module.horus?action=play&id=8e9b38c4e2ccea42100f8f59e7ca25b58e584310
 #EXTINF:-1 tvg-id="M+ LaLiga HD" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="LA LIGA",M+ LaLiga 1080p **
-plugin://script.module.horus?action=play&id=cd101f9de15832fe55317a092fc3d1644e4ff291
-#EXTINF:-1 tvg-id="M+ LaLiga HD" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="LA LIGA",M+ LaLiga 1080p **
-plugin://script.module.horus?action=play&id=6b6deddb4cefe778f9246610765f089b7b691591
+plugin://script.module.horus?action=play&id=caf6b1aac4235890e27879f26896ee0ce62a031f
 #EXTINF:-1 tvg-id="M+ LaLiga 2 HD" tvg-logo="https://i.ibb.co/Tc97zSb/liga2.png" group-title="LA LIGA",M+ LaLiga 2 720p **
-plugin://script.module.horus?action=play&id=f063f909e29602ae8ba8207ecb0880dcc520c8a7
+plugin://script.module.horus?action=play&id=8e2e39eb7f861f30722b7cd129c2ac1b9cd7d20e
 #EXTINF:-1 tvg-id="M+ LaLiga 2 HD" tvg-logo="https://i.ibb.co/Tc97zSb/liga2.png" group-title="LA LIGA",M+ LaLiga 2 1080p **
-plugin://script.module.horus?action=play&id=242980457bacfb9ac430557c7d7a21dbf492aa74
+plugin://script.module.horus?action=play&id=3325820216e91869011410ce34ce50a4a125ae15
+#EXTINF:-1 tvg-id="M+ LaLiga 3 HD" tvg-logo="https://i.ibb.co/BZF0xG9/liga3.png" group-title="LA LIGA",M+ LaLiga 3 720p **
+plugin://script.module.horus?action=play&id=eaf845280985fbfcdf4163e2d8f2c5e5ca74fbac
+#EXTINF:-1 tvg-id="M+ LaLiga 3 HD" tvg-logo="https://i.ibb.co/BZF0xG9/liga3.png" group-title="LA LIGA",M+ LaLiga 3 1080p **
+plugin://script.module.horus?action=play&id=62c23021c106f3d86b37b7b1da927d20fb3c84ea
+#EXTINF:-1 tvg-id="M+ LaLiga 4" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/spain/laliga-tv-4-por-movistar-plus-es.png" group-title="LA LIGA",M+ LaLiga 4 720p **
+plugin://script.module.horus?action=play&id=afded98969193e159cfe1daaf14f5f8cf1c35c18
+#EXTINF:-1 tvg-id="M+ LaLiga 4" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/spain/laliga-tv-4-por-movistar-plus-es.png" group-title="LA LIGA",M+ LaLiga 4 1080p **
+plugin://script.module.horus?action=play&id=29d69a822978713729c6121b0fc812dac2a41131
+#EXTINF:-1 tvg-id="M+ Liga de Campeones HD" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Liga%20de%20Campeones.png" group-title="LIGA DE CAMPEONES",M+ Liga de Campeones 720p *
+plugin://script.module.horus?action=play&id=527bcff5a11d9f8a1b7e40328944e40775de35a4
+#EXTINF:-1 tvg-id="M+ Liga de Campeones HD" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Liga%20de%20Campeones.png" group-title="LIGA DE CAMPEONES",M+ Liga de Campeones 720p **
+plugin://script.module.horus?action=play&id=2d052805afe89c6ddd50a701c1b037a212f8c668
+#EXTINF:-1 tvg-id="M+ Liga de Campeones HD" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Liga%20de%20Campeones.png" group-title="LIGA DE CAMPEONES",M+ Liga de Campeones 1080p *
+plugin://script.module.horus?action=play&id=bf724ca04fefc226a51c1b6c4f6700fdf3b23a92
+#EXTINF:-1 tvg-id="M+ Liga de Campeones HD" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Liga%20de%20Campeones.png" group-title="LIGA DE CAMPEONES",M+ Liga de Campeones 1080p **
+plugin://script.module.horus?action=play&id=6858c9d0c04a399ad6c63c06d1fd84adcf4f0962
+#EXTINF:-1 tvg-id="M+ Liga de Campeones HD" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Liga%20de%20Campeones.png" group-title="LIGA DE CAMPEONES",M+ Liga de Campeones 1080p **
+plugin://script.module.horus?action=play&id=2a7d0034374857d07655624ead989f9854902023
+#EXTINF:-1 tvg-id="M+ Liga de Campeones 2 HD" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Liga%20de%20Campeones%202.png" group-title="LIGA DE CAMPEONES",M+ Liga de Campeones 2 1080p *
+plugin://script.module.horus?action=play&id=424065d6d1e52f7aa752d17d8edc3a445ce14923
+#EXTINF:-1 tvg-id="M+ Liga de Campeones 2 HD" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Liga%20de%20Campeones%202.png" group-title="LIGA DE CAMPEONES",M+ Liga de Campeones 2 1080p **
+plugin://script.module.horus?action=play&id=d98e493880b8554a359f5f176396c90609b68d96
+#EXTINF:-1 tvg-id="M+ Liga de Campeones 3 HD" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Liga%20de%20Campeones%203.png" group-title="LIGA DE CAMPEONES",M+ Liga de Campeones 3 720p **
+plugin://script.module.horus?action=play&id=e0d0a88677e3f00a6df31907685608d8977dae0e
+#EXTINF:-1 tvg-id="M+ Liga de Campeones 3 HD" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Liga%20de%20Campeones%203.png" group-title="LIGA DE CAMPEONES",M+ Liga de Campeones 3 1080p *
+plugin://script.module.horus?action=play&id=d3fb8576889bd7740279d4df2b25ad07a6a40d73
+#EXTINF:-1 tvg-id="M+ Liga de Campeones 3 HD" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Liga%20de%20Campeones%203.png" group-title="LIGA DE CAMPEONES",M+ Liga de Campeones 3 1080p **
+plugin://script.module.horus?action=play&id=491de6971b91e5571f8b63a8476225a978aa95fe
+#EXTINF:-1 tvg-id="M+ Liga de Campeones 4" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Liga%20de%20Campeones%204.png" group-title="LIGA DE CAMPEONES",M+ Liga de Campeones 4 720p **
+plugin://script.module.horus?action=play&id=776d90cded48201d18ef9d350d0cce337314dcb6
+#EXTINF:-1 tvg-id="M+ Liga de Campeones 5" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Liga%20de%20Campeones%205.png" group-title="LIGA DE CAMPEONES",M+ Liga de Campeones 5 1080p *
+plugin://script.module.horus?action=play&id=a9c74cf2e0c00730c693e9b528cda85b934cad8c
+#EXTINF:-1 tvg-id="M+ Liga de Campeones 5" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Liga%20de%20Campeones%205.png" group-title="LIGA DE CAMPEONES",M+ Liga de Campeones 5 1080p **
+plugin://script.module.horus?action=play&id=e2c9bb19f2ceb1bd6ab6f8139d5910b812f6be8b
+#EXTINF:-1 tvg-id="M+ Liga de Campeones 5" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Liga%20de%20Campeones%205.png" group-title="LIGA DE CAMPEONES",M+ Liga de Campeones 5 1080p **
+plugin://script.module.horus?action=play&id=e530b9e2c3de37b10afe840f7eb5ef98843a35ee
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Liga%20de%20Campeones%205.png" group-title="LIGA DE CAMPEONES",M+ Liga de Campeones 6 720p **
+plugin://script.module.horus?action=play&id=9dee7f035f2bda6ed9813d04dce4ea783ba00ecf
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Liga%20de%20Campeones%205.png" group-title="LIGA DE CAMPEONES",M+ Liga de Campeones 6 1080p *
+plugin://script.module.horus?action=play&id=97c8615fee99473a37d72f72d40d9837a53a04e8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Liga%20de%20Campeones%205.png" group-title="LIGA DE CAMPEONES",M+ Liga de Campeones 6 1080p **
+plugin://script.module.horus?action=play&id=5f54a257e1c4bb56e67d8323231bf0bf8bdeca2c
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Liga%20de%20Campeones%205.png" group-title="LIGA DE CAMPEONES",M+ Liga de Campeones 6 1080p **
+plugin://script.module.horus?action=play&id=471d4d7dbf2f56955d533edefe658c445725c364
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Liga%20de%20Campeones%205.png" group-title="LIGA DE CAMPEONES",M+ Liga de Campeones 7 1080p *
+plugin://script.module.horus?action=play&id=47c7b8f66f3c9fbc4d630ad0983ed717311694f7
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Liga%20de%20Campeones%205.png" group-title="LIGA DE CAMPEONES",M+ Liga de Campeones 7 1080p **
+plugin://script.module.horus?action=play&id=c3f5b2e587ae563e7cd58841cc80e26b0762d1ec
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Liga%20de%20Campeones%205.png" group-title="LIGA DE CAMPEONES",M+ Liga de Campeones 8 1080p *
+plugin://script.module.horus?action=play&id=94ff6b6845715a426c2965d508b5a13547cb839f
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Liga%20de%20Campeones%205.png" group-title="LIGA DE CAMPEONES",M+ Liga de Campeones 9 1080p **
+plugin://script.module.horus?action=play&id=f482f989cf68bd15e134b36cf34a0be5dd3b848c
 #EXTINF:-1 tvg-id="Movistar Plus+ HD" tvg-logo="https://i.ibb.co/hFYPWbpJ/plus.png" group-title="MOVISTAR",MOVISTAR PLUS 720p *
-plugin://script.module.horus?action=play&id=c92f31eb6ccb31d4b2a1097c8ccfbebb21db2011
+plugin://script.module.horus?action=play&id=e014ef98625b8ff64d8b9e1b6d306a36b9280627
 #EXTINF:-1 tvg-id="Movistar Plus+ HD" tvg-logo="https://i.ibb.co/hFYPWbpJ/plus.png" group-title="MOVISTAR",MOVISTAR PLUS 1080p *
-plugin://script.module.horus?action=play&id=d52cb6f65672db0c53cfb8dee5fd56e3a0d25eef
+plugin://script.module.horus?action=play&id=6dd276db7f56f52974f267d6c6843183bedc142f
 #EXTINF:-1 tvg-id="Movistar Plus+ HD" tvg-logo="https://i.ibb.co/hFYPWbpJ/plus.png" group-title="MOVISTAR",MOVISTAR PLUS 1080p **
-plugin://script.module.horus?action=play&id=1efe5a9987f24e5202fe8a0c791265f04f6d7149
-#EXTINF:-1 tvg-id="M+ Deportes HD" tvg-logo="https://i.ibb.co/CV4CLjz/deportes.png" group-title="MOVISTAR DEPORTES",M+ Deportes 720p **
-plugin://script.module.horus?action=play&id=8322b1a5299dad6fbb4630500457b930dc874a30
-#EXTINF:-1 tvg-id="M+ Deportes HD" tvg-logo="https://i.ibb.co/CV4CLjz/deportes.png" group-title="MOVISTAR DEPORTES",M+ Deportes 1080p **
-plugin://script.module.horus?action=play&id=7334617fd5256ee9d60f4178efbe8992eed215a2
-#EXTINF:-1 tvg-id="M+ Deportes 2 HD" tvg-logo="https://i.ibb.co/q95fBKV/deportes2.png" group-title="MOVISTAR DEPORTES",M+ Deportes 2 720p *
-plugin://script.module.horus?action=play&id=0072ce80c2a535ca68a0ce26c1115727e6b6a759
-#EXTINF:-1 tvg-id="M+ Deportes 2 HD" tvg-logo="https://i.ibb.co/q95fBKV/deportes2.png" group-title="MOVISTAR DEPORTES",M+ Deportes 2 720p **
-plugin://script.module.horus?action=play&id=953cc70ed58aad83879f65793495b63f14d4efff
-#EXTINF:-1 tvg-id="M+ Deportes 2 HD" tvg-logo="https://i.ibb.co/q95fBKV/deportes2.png" group-title="MOVISTAR DEPORTES",M+ Deportes 2 1080p **
-plugin://script.module.horus?action=play&id=590a76f5956024c75d3c0b0d8897723677845726
-#EXTINF:-1 tvg-id="M+ Deportes 3" tvg-logo="https://i.ibb.co/jDg5qWD/deportes3.png" group-title="MOVISTAR DEPORTES",M+ Deportes 3 720p *
-plugin://script.module.horus?action=play&id=8634feefd06d5d299a5f131ebd339c220ff3bc23
-#EXTINF:-1 tvg-id="M+ Deportes 3" tvg-logo="https://i.ibb.co/jDg5qWD/deportes3.png" group-title="MOVISTAR DEPORTES",M+ Deportes 3 720p **
-plugin://script.module.horus?action=play&id=46466f060e934d2424dfd98097ef5edc8c4d0228
-#EXTINF:-1 tvg-id="M+ Deportes 3" tvg-logo="https://i.ibb.co/jDg5qWD/deportes3.png" group-title="MOVISTAR DEPORTES",M+ Deportes 3 1080p **
-plugin://script.module.horus?action=play&id=5e64175d8c2d502423f831359319406c84f19894
-#EXTINF:-1 tvg-id="M+ Deportes 4" tvg-logo="https://i.ibb.co/WDN9NN9/deportes4.png" group-title="MOVISTAR DEPORTES",M+ Deportes 4 720p *
-plugin://script.module.horus?action=play&id=32196b54adce1f3d8927192fe9a4f9f19c63d867
-#EXTINF:-1 tvg-id="M+ Deportes 4" tvg-logo="https://i.ibb.co/WDN9NN9/deportes4.png" group-title="MOVISTAR DEPORTES",M+ Deportes 4 1080p **
-plugin://script.module.horus?action=play&id=19f28b9f0a0a3e82366e5f0ca9cab025273fcb5b
-#EXTINF:-1 tvg-id="M+ Deportes 5" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/spain/deportes-5-por-movistar-plus-es.png" group-title="MOVISTAR DEPORTES",M+ Deportes 5 1080p *
-plugin://script.module.horus?action=play&id=810e8113924b9d569a19b8e2fb05ecb2456c3443
-#EXTINF:-1 tvg-id="M+ Deportes 5" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/spain/deportes-5-por-movistar-plus-es.png" group-title="MOVISTAR DEPORTES",M+ Deportes 5 1080p **
-plugin://script.module.horus?action=play&id=75502f91dcb15c0cc33829b16f83c6f8956b7296
-#EXTINF:-1 tvg-id="M+ Deportes 7" tvg-logo="https://www.movistarplus.es/recorte/n/caratula5/M2114916V1621463" group-title="MOVISTAR DEPORTES",M+ Deportes 7 1080p *
-plugin://script.module.horus?action=play&id=6957692a3b4c8cc9f8f5ed3c0fb8983b6ab26884
-#EXTINF:-1 tvg-id="M+ Deportes 7" tvg-logo="https://www.movistarplus.es/recorte/n/caratula5/M2114916V1621463" group-title="MOVISTAR DEPORTES",M+ Deportes 7 1080p **
-plugin://script.module.horus?action=play&id=1781568611a722da0bb3cc82a8ce37846e64c57b
-#EXTINF:-1 tvg-id="M+ Golf 2 HD" tvg-logo="https://r2.thesportsdb.com/images/media/channel/logo/irjqp71744196637.png" group-title="MOVISTAR DEPORTES",M+ Golf 2 1080p *
-plugin://script.module.horus?action=play&id=8e5ec47c51c0152e1de6d8c1e424d327b96fbc3e
+plugin://script.module.horus?action=play&id=c1ed5554ab4df934bd1205fe11d239465355f001
 #EXTINF:-1 tvg-id="M+ Vamos HD" tvg-logo="https://i.ibb.co/gWMRpFB/vamos.png" group-title="MOVISTAR DEPORTES",M+ Vamos 720p *
-plugin://script.module.horus?action=play&id=0ec14090fbebe30bf4908c96cf852ac1c2dc2f6d
+plugin://script.module.horus?action=play&id=50670fd16f98f4ba1f261e39a3bd33874e9a77db
 #EXTINF:-1 tvg-id="M+ Vamos HD" tvg-logo="https://i.ibb.co/gWMRpFB/vamos.png" group-title="MOVISTAR DEPORTES",M+ Vamos 720p **
-plugin://script.module.horus?action=play&id=50e7d03bc671566a5e90a1adf04d36ab0fb36ede
-#EXTINF:-1 tvg-id="M+ Vamos HD" tvg-logo="https://i.ibb.co/gWMRpFB/vamos.png" group-title="MOVISTAR DEPORTES",M+ Vamos 1080p *
-plugin://script.module.horus?action=play&id=067cb27a186f2d8807e9628de72eef18c7fcfdab
+plugin://script.module.horus?action=play&id=6d18622c8e610ac89103797d814d32e2369b7f79
 #EXTINF:-1 tvg-id="M+ Vamos HD" tvg-logo="https://i.ibb.co/gWMRpFB/vamos.png" group-title="MOVISTAR DEPORTES",M+ Vamos 1080p **
-plugin://script.module.horus?action=play&id=e8cb140fd464e9c981526eb9bf914b930368203d
-#EXTINF:-1 tvg-id="M+ Vamos 3" tvg-logo="https://i.ibb.co/gWMRpFB/vamos.png" group-title="MOVISTAR DEPORTES",M+ VAMOS 3 720p *
-plugin://script.module.horus?action=play&id=60553e4e14b033c37e4a713e39f0640842e69968
+plugin://script.module.horus?action=play&id=e95aac680544b7a60b1e5bbd12abadbff1f75662
+#EXTINF:-1 tvg-id="M+ Vamos 2" tvg-logo="https://i.ibb.co/gWMRpFB/vamos.png" group-title="MOVISTAR DEPORTES",M+ VAMOS 2 1080p **
+plugin://script.module.horus?action=play&id=940ff8a95dfa12c64f3953a69ae4dd70e859e41f
 #EXTINF:-1 tvg-id="M+ Vamos 3" tvg-logo="https://i.ibb.co/gWMRpFB/vamos.png" group-title="MOVISTAR DEPORTES",M+ VAMOS 3 720p **
-plugin://script.module.horus?action=play&id=a790943bc14f8fea8ebb89d2b932895e7c200f34
+plugin://script.module.horus?action=play&id=de27d8a54ab55c54265ede7cdf99879ce1052f6c
 #EXTINF:-1 tvg-id="M+ Vamos 3" tvg-logo="https://i.ibb.co/gWMRpFB/vamos.png" group-title="MOVISTAR DEPORTES",M+ VAMOS 3 1080p *
-plugin://script.module.horus?action=play&id=1aa635da41d4ee65e2bb5ef839d5764cf52eca37
-#EXTINF:-1 tvg-id="Primera Federación" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/d/df/Logo_Primera_RFEF_2021.png/revision/latest?cb=20230620215900&path-prefix=es" group-title="RFEF TV",RFEF TV 1080p *
-plugin://script.module.horus?action=play&id=9e0f6339b24abfade4e7f2cba67cc66540f47279
-#EXTINF:-1 tvg-id="Primera Federación" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/d/df/Logo_Primera_RFEF_2021.png/revision/latest?cb=20230620215900&path-prefix=es" group-title="RFEF TV",RFEF TV 1080p **
-plugin://script.module.horus?action=play&id=037c2dc1d4716fee90aa7408f053a33d8cb7830a
-#EXTINF:-1 group-title="AYUDANOS",AYUDANOS *
-plugin://script.module.horus?action=play&id=64c69b5ba64f187620dff86614928f478bcc15da
-#EXTINF:-1 group-title="AYUDANOS",AYUDANOS **
-plugin://script.module.horus?action=play&id=553f94777393d85f1fb4cc10401cd2653dabb6a5
-#EXTINF:-1 group-title="DEPORTES",A Punt 1080p *
-plugin://script.module.horus?action=play&id=a6952983b263e00783f302614e899aab8c70a84d
-#EXTINF:-1 group-title="DEPORTES",A Punt 1080p *
-plugin://script.module.horus?action=play&id=b09e23be942d6cdd0311bd3ecd023a595c6de095
-#EXTINF:-1 group-title="DEPORTES",A Punt 1080p **
-plugin://script.module.horus?action=play&id=a09037d4f4246d5750e379c802aa59d80c00b255
-#EXTINF:-1 group-title="DEPORTES",A Punt 1080p **
-plugin://script.module.horus?action=play&id=05d2c4cf442a49187a35b7db1a66ca747c297a2d
-#EXTINF:-1 tvg-id="Esport 3" tvg-logo="https://img.3cat.cat/multimedia/jpg/1/5/1697802708951.jpg" group-title="DEPORTES",Esport3 720p *
-plugin://script.module.horus?action=play&id=50403627a4a5dfc3e13447ac29612cbbdfbd5b50
-#EXTINF:-1 tvg-id="Esport 3" tvg-logo="https://img.3cat.cat/multimedia/jpg/1/5/1697802708951.jpg" group-title="DEPORTES",Esport3 1080p *
-plugin://script.module.horus?action=play&id=0da3c66021482f05ccd5d03c3ce8ce3928e3e6b6
-#EXTINF:-1 tvg-id="Esport 3" tvg-logo="https://img.3cat.cat/multimedia/jpg/1/5/1697802708951.jpg" group-title="DEPORTES",Esport3 1080p **
-plugin://script.module.horus?action=play&id=761e7f978a36dff56a37a78003356e41c2202c75
-#EXTINF:-1 tvg-id="Real Madrid TV" tvg-logo="https://cdn.sincroguia.tv/uploads/channels/xlogo-real-madrid-tv-158.jpg.pagespeed.ic.MN53oqBu9E.jpg" group-title="DEPORTES",Real Madrid TV 1080p *
-plugin://script.module.horus?action=play&id=0360cceabd02e41e238359b17beaeec2e8c9da06
-#EXTINF:-1 tvg-id="Real Madrid TV" tvg-logo="https://cdn.sincroguia.tv/uploads/channels/xlogo-real-madrid-tv-158.jpg.pagespeed.ic.MN53oqBu9E.jpg" group-title="DEPORTES",Real Madrid TV 1080p **
-plugin://script.module.horus?action=play&id=1d78709bec29e808d3b1faac099aa80f256590b9
-#EXTINF:-1 tvg-id="Teledeporte" tvg-logo="https://img2.rtve.es/n/15966755" group-title="DEPORTES",Teledeporte 720p **
-plugin://script.module.horus?action=play&id=7871eb2e71066203f9b6fa7301c1b82f5b839734
+plugin://script.module.horus?action=play&id=3025035e4f3d4efac0080c277ca96c8b5ef17358
+#EXTINF:-1 tvg-id="M+ Vamos 3" tvg-logo="https://i.ibb.co/gWMRpFB/vamos.png" group-title="MOVISTAR DEPORTES",M+ VAMOS 3 1080p **
+plugin://script.module.horus?action=play&id=cded75a263b7089fb2938b5b7029fbdd766712d3
 #EXTINF:-1 tvg-id="Teledeporte" tvg-logo="https://img2.rtve.es/n/15966755" group-title="DEPORTES",Teledeporte 1080p *
-plugin://script.module.horus?action=play&id=c9003f80224a0595e6e5d9745c4843ae357aad68
+plugin://script.module.horus?action=play&id=b9d34d8912fcd31135ea413ab94ba15ed1a459bb
 #EXTINF:-1 tvg-id="Teledeporte" tvg-logo="https://img2.rtve.es/n/15966755" group-title="DEPORTES",Teledeporte 1080p **
-plugin://script.module.horus?action=play&id=c963fb897fb22007f20452bdf741430ebd46a83d
-#EXTINF:-1 group-title="GOLF",Sky Sport Golf **
-plugin://script.module.horus?action=play&id=a2a0bddf8816babbbc1a700521df07f8a27750ea
-#EXTINF:-1 group-title="GOLF",Sky Sport Golf **
-plugin://script.module.horus?action=play&id=d59da16a314cc37a82391f4007326b12d4135240
-#EXTINF:-1 group-title="GOLF",Sky Sports Golf 720p *
-plugin://script.module.horus?action=play&id=f7cbf852e441ff3b1add8f63f8fa4bddf5c12345
-#EXTINF:-1 tvg-logo="https://espnpressroom.com/us/files/2023/02/New-NBA-Logo.png" group-title="NBA",NBA ESPN 720p *
-plugin://script.module.horus?action=play&id=b7de665a1961424dd92c1079252b1840cdd6999c
-#EXTINF:-1 tvg-logo="https://www.vhv.rs/dpng/d/431-4310509_nba-league-pass-logo-png-transparent-nba-league.png" group-title="NBA",NBA League Pass 720p *
-plugin://script.module.horus?action=play&id=39f79353c15a6291f0d136a0ddcbe6c731bff7e1
+plugin://script.module.horus?action=play&id=45a5fb1310909d807f964b9b6cad11d181e63710
